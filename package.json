@@ -1,0 +1,17 @@
+{
+  "name": "tz-office-core",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TZ HEADQUARTERS portable 3D office core V2.1 (map-style camera, articulated characters, A* pathfinding). Only runtime dependency: three.",
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/three": "^0.180.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit --strict --target es2022 --module esnext --moduleResolution bundler src/office.ts"
+  }
+}
